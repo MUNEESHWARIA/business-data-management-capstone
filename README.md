@@ -32,6 +32,12 @@ Three critical gaps were costing RVI time and money:
 | **Fields** | 26 variables across operational, financial, investigative & admin domains |
 | **Collection Method** | Direct extraction from RVI's internal Excel tracking system |
 
+## Data Source and Confidentiality
+
+This project was completed as part of the Business Data Management Capstone at IIT Madras using real-world operational data obtained with written permission from the organisation for academic purposes.
+
+The original dataset is not publicly distributed to protect business confidentiality and customer privacy. This repository presents the analytical methodology and findings suitable for public disclosure.
+
 **Key field categories:**
 - Operational: Claim No., Status, Turnaround Time (TAT)
 - Investigation: Type, Police Station, RTI Date
